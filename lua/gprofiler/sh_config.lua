@@ -12,7 +12,7 @@ GProfiler.Config.LOG_LOAD = false
 
 -- Access
 GProfiler.Config.AllowedSteamIDs = { -- SteamIDs that can access GProfiler
-	["76561197963057641"] = true
+	["76561198XXXXXXXXX"] = true
 }
 
 GProfiler.Config.AllowSuperAdmin = false -- Allow players with superadmin (Player:IsSuperAdmin()) to access GProfiler regardless of other checks.
